@@ -63,6 +63,33 @@ hr {
     background: linear-gradient(to right, transparent, #76202f, #b52b43, #76202f, transparent);
 }
 
+#msgs::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 380px;
+    height: 380px;
+    margin-top: 37px;
+    margin-left: -190px;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        url("GoldHEN.svg") center no-repeat,
+        radial-gradient(circle closest-side,
+            rgba(108, 23, 42, 1.000) 0%,
+            rgba(108, 23, 42, 0.968) 10%,
+            rgba(108, 23, 42, 0.876) 20%,
+            rgba(108, 23, 42, 0.739) 30%,
+            rgba(108, 23, 42, 0.578) 40%,
+            rgba(108, 23, 42, 0.414) 50%,
+            rgba(108, 23, 42, 0.265) 60%,
+            rgba(108, 23, 42, 0.146) 70%,
+            rgba(108, 23, 42, 0.062) 80%,
+            rgba(108, 23, 42, 0.015) 90%,
+            rgba(108, 23, 42, 0.000) 100%);
+}
+
 @media (orientation: portrait) {
     body {
         background-size: 100% 100%, 100% 780px;
